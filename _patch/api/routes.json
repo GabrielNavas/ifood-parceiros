@@ -1,0 +1,6 @@
+{
+  "/api/partners*": "/partners$1",
+  "/api/expenses*": "/expenses$1",
+  "/api/revenues*": "/revenues$1",
+  "/api/transactions*": "/transactions$1"
+}

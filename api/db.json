@@ -1,0 +1,45 @@
+{
+  "partners": [
+    {
+      "id": 1,
+      "name": "Restaurante do Z\u00e9",
+      "email": "ze@rest.com",
+      "cnpj": "12.345.678/0001-99",
+      "status": "ativo"
+    },
+    {
+      "id": 2,
+      "name": "Pizzaria Bella",
+      "email": "contato@bellapizza.com",
+      "cnpj": "98.765.432/0001-11",
+      "status": "ativo"
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1,
+      "date": "2024-08-01",
+      "description": "Aluguel da cozinha",
+      "category": "Aluguel",
+      "amount": 1200.0
+    }
+  ],
+  "revenues": [
+    {
+      "id": 1,
+      "date": "2024-06-30",
+      "orderId": "91346",
+      "type": "Venda",
+      "amount": 55.9
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "product": "Combo Burger",
+      "date": "2023-10-27",
+      "amount": 35.6,
+      "status": "Completo"
+    }
+  ]
+}

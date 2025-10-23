@@ -1,0 +1,11 @@
+{
+  "name": "ifood-parceiros",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:api": "json-server --watch api/db.json --routes api/routes.json --port 3000 --delay 350"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

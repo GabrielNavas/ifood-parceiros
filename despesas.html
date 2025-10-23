@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Despesas — iFood Parceiros</title>
+  
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/global.css">
+<link rel="stylesheet" href="styles/layout.css">
+
+</head>
+<body>
+  <div class="container app">
+    <div id="sidebar-mount"></div>
+    <main class="content">
+      
+<header class="header">
+  <h1 class="page-title">Gestão de Despesas</h1>
+  <button class="btn light small" id="d-export">Exportar</button>
+</header>
+
+<section class="card card-section">
+  <div class="grid" style="grid-template-columns:2fr 1fr 1fr 1fr auto; gap:12px">
+    <label>Descrição <input id="d-desc" class="input" placeholder="Ex: Aluguel da cozinha"></label>
+    <label>Valor <input id="d-valor" class="input" type="number" step="0.01" placeholder="0,00"></label>
+    <label>Data <input id="d-data" class="input" type="date"></label>
+    <label>Categoria
+      <select id="d-cat" class="select">
+        <option>Insumos</option><option>Contas</option><option>Aluguel</option><option>Marketing</option>
+      </select>
+    </label>
+    <div class="flex" style="align-items:end"><button id="d-add" class="btn small" style="height:44px">Adicionar</button></div>
+  </div>
+</section>
+
+<section class="card card-section">
+  <table id="t-despesas" class="table"></table>
+</section>
+
+    </main>
+  </div>
+  <script type="module" src="scripts/main.js"></script>
+  
+<script type="module" src="scripts/despesas.js"></script>
+
+</body>
+</html>

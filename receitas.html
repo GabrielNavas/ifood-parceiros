@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Receitas — iFood Parceiros</title>
+  
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/global.css">
+<link rel="stylesheet" href="styles/layout.css">
+
+</head>
+<body>
+  <div class="container app">
+    <div id="sidebar-mount"></div>
+    <main class="content">
+      
+<header class="header">
+  <h1 class="page-title">Gestão de Receitas</h1>
+  <button class="btn light small" id="r-export">Exportar</button>
+</header>
+
+<section class="card card-section">
+  <div class="grid" style="grid-template-columns:1fr 1fr 1fr auto; gap:12px">
+    <label>De <input type="date" class="input"></label>
+    <label>Até <input type="date" class="input"></label>
+    <label>Tipo <select class="select"><option>Todas</option><option>Venda</option><option>Taxa</option><option>Gorjeta</option></select></label>
+  </div>
+</section>
+
+<section class="card card-section">
+  <table id="t-receitas" class="table"></table>
+</section>
+
+    </main>
+  </div>
+  <script type="module" src="scripts/main.js"></script>
+  
+<script type="module" src="scripts/receitas.js"></script>
+
+</body>
+</html>

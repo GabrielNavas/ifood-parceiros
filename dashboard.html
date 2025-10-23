@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — iFood Parceiros</title>
+  
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/global.css">
+<link rel="stylesheet" href="styles/layout.css">
+
+</head>
+<body>
+  <div class="container app">
+    <div id="sidebar-mount"></div>
+    <main class="content">
+      
+<header class="header">
+  <h1 class="page-title">Dashboard</h1>
+  <div><select class="select"><option>Last 30 days</option><option>Últimos 7 dias</option></select></div>
+</header>
+
+<section class="kpis">
+  <div class="card card-section">
+    <div class="subtle">Receita Total</div>
+    <div class="flex" style="align-items:end; gap:6px"><div id="k-rev" style="font-weight:800;font-size:26px">R$ 15.000,00</div><span class="badge success">+10%</span></div>
+  </div>
+  <div class="card card-section">
+    <div class="subtle">Despesas Totais</div>
+    <div class="flex" style="align-items:end; gap:6px"><div id="k-exp" style="font-weight:800;font-size:26px">R$ 8.000,00</div><span class="badge danger">-5%</span></div>
+  </div>
+  <div class="card card-section">
+    <div class="subtle">Lucro Líquido</div>
+    <div class="flex" style="align-items:end; gap:6px"><div id="k-net" style="font-weight:800;font-size:26px">R$ 7.000,00</div><span class="badge success">+15%</span></div>
+  </div>
+  <div class="card card-section">
+    <div class="subtle">Ticket Médio</div>
+    <div class="flex" style="align-items:end; gap:6px"><div id="k-avg" style="font-weight:800;font-size:26px">R$ 55,00</div><span class="badge success">+2%</span></div>
+  </div>
+</section>
+
+<section class="grid" style="grid-template-columns:1fr 1fr; gap:14px; margin-top:14px">
+  <div class="card card-section">
+    <div class="flex" style="align-items:center; justify-content:space-between">
+      <div>
+        <div class="subtle">Receita vs. Despesas</div>
+        <div style="font-weight:800;font-size:22px">R$ 7.000,00 <span class="badge success">+15%</span></div>
+      </div>
+    </div>
+    <canvas id="chart-rev-exp" class="chart"></canvas>
+  </div>
+  <div class="card card-section">
+    <div class="subtle">Performance por Produto</div>
+    <canvas id="chart-products" class="chart"></canvas>
+  </div>
+</section>
+
+<section class="card card-section" style="margin-top:14px">
+  <div class="flex" style="align-items:center; justify-content:space-between">
+    <h3 style="margin:0">Transações Recentes</h3><a href="#" class="subtle">View All</a>
+  </div>
+  <table id="t-recent" class="table" style="margin-top:8px"></table>
+</section>
+
+    </main>
+  </div>
+  <script type="module" src="scripts/main.js"></script>
+  
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script type="module" src="scripts/dashboard.js"></script>
+
+</body>
+</html>
